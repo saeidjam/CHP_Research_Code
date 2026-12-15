@@ -1,0 +1,8 @@
+Question:
+{question}
+
+Answer:
+{answer}
+
+Critique:
+{critique}

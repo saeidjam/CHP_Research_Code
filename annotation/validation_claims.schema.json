@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "validation_claims.jsonl row",
+  "type": "object",
+  "required": ["id", "question", "domain", "source_model", "claim", "human_category"],
+  "properties": {
+    "id": {"type": "string"},
+    "question": {"type": "string"},
+    "domain": {"type": "string"},
+    "source_model": {"type": "string"},
+    "claim": {"type": "string"},
+    "response": {"type": "string"},
+    "human_category": {"type": "integer", "minimum": 1, "maximum": 5},
+    "annotator_1": {"type": "integer", "minimum": 1, "maximum": 5},
+    "annotator_2": {"type": "integer", "minimum": 1, "maximum": 5}
+  }
+}

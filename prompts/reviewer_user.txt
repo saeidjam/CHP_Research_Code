@@ -1,0 +1,10 @@
+Question:
+{question}
+
+[Answer of agent 1]
+{answer_1}
+
+[Answer of agent 2]
+{answer_2}
+
+Write the improved, factually accurate answer.

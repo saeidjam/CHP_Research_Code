@@ -1,0 +1,1 @@
+Rate the answer to the question on three criteria, each a number in [0, 1]: coherence (logical organization and clarity), completeness (coverage of what the question asks), and relevance (focus on the question). Do not rate factual accuracy. Return JSON: {"coherence": x, "completeness": y, "relevance": z}.

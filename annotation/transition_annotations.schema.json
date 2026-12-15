@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "transition_annotations.jsonl row",
+  "type": "object",
+  "required": ["cascade_id", "step", "source", "auto", "manual", "source_claim", "source_hallucinated"],
+  "properties": {
+    "cascade_id": {"type": "string"},
+    "step": {"type": "integer"},
+    "source": {"type": "integer"},
+    "auto": {"type": "string"},
+    "manual": {"enum": ["stable", "corrected", "weakened", "preserved", "amplified", "overcorrected", "merged", "deleted_correct", "deleted_halluc", "unverifiable"]},
+    "source_claim": {"type": "string"},
+    "target_claim": {"type": ["string", "null"]},
+    "source_hallucinated": {"type": "boolean"},
+    "merge_sim": {"type": ["number", "null"]}
+  }
+}

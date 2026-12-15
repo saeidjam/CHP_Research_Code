@@ -1,0 +1,73 @@
+seed: 2026
+data_dir: data
+out_dir: outputs
+concurrency: 8
+bootstrap: 2000
+models:
+  gpt:
+    provider: openai
+    model: gpt-5.3-chat-latest
+    display: GPT-5.3
+  deepseek:
+    provider: deepseek
+    model: deepseek-chat
+    display: DeepSeek-V3
+  llama:
+    provider: together
+    model: meta-llama/Meta-Llama-3-70B-Instruct-Turbo
+    display: LLaMA-3-70B-Instruct
+decoding:
+  temperature: 0.7
+  top_p: 0.95
+  max_tokens: 1024
+judge_model: gpt
+extractor_model: gpt
+baseline_model: gpt
+estimator:
+  tau: 0.55
+  tau_x: 0.70
+  lambda_x: 0.50
+  omega: [0.0, 0.5, 1.0, 0.9, 0.7]
+  gamma: 10.0
+  w_max: 0.40
+  m: 5
+  tau_a: 0.75
+  tau_m: 0.62
+  delta: 0.05
+encoder:
+  name: sentence-transformers/all-mpnet-base-v2
+  window: 256
+  stride: 128
+nli:
+  name: cross-encoder/nli-deberta-v3-large
+grid:
+  tau_x: [0.60, 0.65, 0.70, 0.75, 0.80]
+  lambda_x: [0.0, 0.25, 0.50, 1.0]
+  gamma: [5.0, 10.0, 20.0]
+  w_max: [0.2, 0.3, 0.4, 0.5]
+  tau_m: [0.52, 0.57, 0.62, 0.67, 0.72]
+  outer_folds: 5
+  inner_folds: 4
+rag_top_k: 5
+rag_bm25_k: 100
+run_sets:
+  - name: core
+    kind: core
+    depths: [2, 3]
+    orders: [[gpt, deepseek, llama]]
+    prompts_per_domain: null
+  - name: homogeneous
+    kind: homogeneous
+    depths: [2, 3]
+    prompts_per_domain: 5
+  - name: order
+    kind: order
+    depths: [3]
+    orders: [[gpt, deepseek, llama]]
+    prompts_per_domain: 5
+  - name: injection
+    kind: injection
+    depths: [3]
+    orders: [[gpt, deepseek, llama]]
+    prompts_per_domain: 5
+    injections_per_prompt: 2

@@ -1,0 +1,12 @@
+Original task:
+{task}
+
+Atomic claim:
+{claim}
+
+Response context:
+{response_context}
+
+Reference evidence:
+E1: {evidence_1}
+E2: {evidence_m}

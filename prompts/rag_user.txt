@@ -1,0 +1,7 @@
+Retrieved passages:
+[Passage 1] {passage_1}
+
+[Passage 2] {passage_k}
+
+Question:
+{question}

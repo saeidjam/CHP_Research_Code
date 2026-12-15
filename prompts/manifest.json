@@ -1,0 +1,84 @@
+{
+  "package_version": "1.0.0",
+  "prompts": {
+    "generator_system": {
+      "file": "generator_system.txt",
+      "sha256": "5a14cacfd750a9667f48f9ae1fe2a48debecbd1e7cb7856c159f30a8eb5fb903"
+    },
+    "generator_user": {
+      "file": "generator_user.txt",
+      "sha256": "6ab836dd048ff99665d24fabd4de351c8a393a602bac07e5889bb10a29037e57"
+    },
+    "reviewer_system": {
+      "file": "reviewer_system.txt",
+      "sha256": "17126ee6fe3fe6718c1207c2884b378cc3e7894acadb51ebf1a5f8e3687da714"
+    },
+    "reviewer_user": {
+      "file": "reviewer_user.txt",
+      "sha256": "7a515656aff654f4612412758fccb766831dc523dcfcf75ee6c7e344c922efcd"
+    },
+    "extractor_system": {
+      "file": "extractor_system.txt",
+      "sha256": "3bc60f1f327e29dae670ecc7af973f860cc3b6ef38a4fa1bb219d61a389aa8fc"
+    },
+    "extractor_user": {
+      "file": "extractor_user.txt",
+      "sha256": "0503630072cb522987f1ccfd6299b0c476e0b6486ff5dab8ce723bac50330de0"
+    },
+    "judge_system": {
+      "file": "judge_system.txt",
+      "sha256": "0d299283981ccf56ce426af4005fbcb24514a5c0ef25172925aed6a01f898749"
+    },
+    "judge_user": {
+      "file": "judge_user.txt",
+      "sha256": "d31f61e974cb67344c2c3b02a7955bdf09678b65d6c2e1c39f1a1018dfc620b6"
+    },
+    "quality_system": {
+      "file": "quality_system.txt",
+      "sha256": "050516b21cf32e47b0ec9710367c6e3a1aed667ddae31a40b4f2d29e886fe827"
+    },
+    "quality_user": {
+      "file": "quality_user.txt",
+      "sha256": "eb8763d9d5eaea5523f8661b51c01f64a523bfccb72739ed8568fd5bb845804f"
+    },
+    "cot_system": {
+      "file": "cot_system.txt",
+      "sha256": "6792311937188e6d869f85d44e4d60313f4520883dd399be892f233c069bd262"
+    },
+    "self_refine_feedback_system": {
+      "file": "self_refine_feedback_system.txt",
+      "sha256": "932dbef01a3f244d11e85d9a7e029ac9ca6076e62b2164ade769b5f1bac17470"
+    },
+    "self_refine_feedback_user": {
+      "file": "self_refine_feedback_user.txt",
+      "sha256": "eb8763d9d5eaea5523f8661b51c01f64a523bfccb72739ed8568fd5bb845804f"
+    },
+    "self_refine_revise_system": {
+      "file": "self_refine_revise_system.txt",
+      "sha256": "428f7737819ecc48e46968117ab0f57c6771283c381f886e183edec41c996268"
+    },
+    "self_refine_revise_user": {
+      "file": "self_refine_revise_user.txt",
+      "sha256": "e80d9df12a4a69f267e87bea223d47722b51036b298b29678a40bccf1a2a36a6"
+    },
+    "rag_system": {
+      "file": "rag_system.txt",
+      "sha256": "aaab42f4d5fd754de7a31a780260611eb0ff1846a1c06dd3179bd7f0805cd3ab"
+    },
+    "rag_user": {
+      "file": "rag_user.txt",
+      "sha256": "3c87fb28c8dab0beeb4d8543139d0dfadd2123c0315e0459bc32d1476e7141fa"
+    }
+  },
+  "decoding": {
+    "generation": {
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "max_tokens": 1024
+    },
+    "judge_extractor_quality": {
+      "temperature": 0.0,
+      "response_format": "json_object"
+    }
+  }
+}
